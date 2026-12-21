@@ -2037,3 +2037,4 @@ tr:last-child td {
     transition: none !important;
   }
 }
+@media (max-width:650px) { .hero { overflow:clip; } }
