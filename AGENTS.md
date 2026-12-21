@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Retentio architecture
+- Keep the initial frontend demo state in `src/lib/demo-store.tsx`; it is the single browser-storage boundary so real persistence can replace it later.
+- Keep public navigation in the root shell and each dashboard in its own leaf route; shared dashboard presentation belongs in `src/components`.
+- Explicitly label unconnected authentication, device verification, invitations, contact delivery and Wallet issuing as demo-only; never imply a secure or external action succeeded.
